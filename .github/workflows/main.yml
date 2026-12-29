@@ -1,6 +1,7 @@
-name: Build GhostLock
-
-on:
+- name: Build exploit
+  run: |
+    cd exploit
+    bash docker-build.sh binon:
   workflow_dispatch:
 
 jobs:
